@@ -1,0 +1,46 @@
+Moran's I, 2025 localities
+  k=4: 56 units I=0.236 p=0.009 | Bishkek as one unit (53) I=-0.033 p=0.731 | Bishkek excluded (52) I=0.068 p=0.502
+  k=5: 56 units I=0.197 p=0.014 | Bishkek as one unit (53) I=-0.008 p=0.934 | Bishkek excluded (52) I=0.073 p=0.425
+  k=6: 56 units I=0.167 p=0.021 | Bishkek as one unit (53) I=-0.011 p=0.897 | Bishkek excluded (52) I=0.061 p=0.468
+  k=8: 56 units I=0.131 p=0.037 | Bishkek as one unit (53) I=-0.032 p=0.663 | Bishkek excluded (52) I=0.033 p=0.662
+
+HHI trend by sub-period
+  rise 2003-2025 = 0.0118; share after 2022 = 63.9%
+  2003-2025: Kendall tau=0.62 p=0.000, Theil-Sen=0.00036/yr
+  2003-2012: Kendall tau=0.60 p=0.017, Theil-Sen=0.00045/yr
+  2012-2022: Kendall tau=-0.13 p=0.648, Theil-Sen=-0.00008/yr
+  2022-2025: Kendall tau=1.00 p=0.083, Theil-Sen=0.00269/yr
+
+2025 territories: grants vs candidates above 110 points, total admission rate
+     territory_en  ratio_vs_above110  admission_rate_pct
+    Batken oblast               1.43               47.99
+     Bishkek city               0.56               53.09
+         Osh city               1.01               48.71
+Jalal-Abad oblast               1.11               50.65
+ Issyk-Kul oblast               1.20               50.03
+     Naryn oblast               1.45               57.77
+       Osh oblast               1.69               52.89
+     Talas oblast               1.13               58.25
+      Chuy oblast               0.65               43.68
+  national admission rate = 51.1%
+
+rural grant share: historical table vs category table
+  2022: Table 4.3 = 48.8 | category table (Table 4.5) = 48.6
+  2023: Table 4.3 = 50.3 | category table (Table 4.5) = 49.6
+  2024: Table 4.3 = 49.6 | category table (Table 4.5) = 49.6
+  2025: Table 4.3 = 48.2 | category table (Table 4.5) = 48.2
+
+year-on-year change
+  ort_participants_n: 2003->2025 35,247 -> 57,458; 2023->2024 +1.7%; 2024->2025 +10.6%; share of total rise in 2023->2024 = 4%
+  grant_admits_n: 2003->2025 4,626 -> 7,103; 2023->2024 +61.3%; 2024->2025 +1.2%; share of total rise in 2023->2024 = 108%
+
+district panel regions and SHAP
+  districts per region: {'kg_batken': 4, 'kg_chuy': 9, 'kg_issyk_kul': 6, 'kg_jalalabad': 12, 'kg_naryn': 5, 'kg_osh': 4, 'kg_osh_city': 1, 'kg_talas': 2}
+  Talas units kept: ['Айтматовский район', 'Бакай-Атинский район']
+  SHAP students_per_school_reg: 3.39 (38%)
+  SHAP ort_participation_ratio_reg_pct: 1.69 (19%)
+  SHAP emis_selective_private_share_pct: 1.20 (13%)
+  SHAP students_per_female_teacher_reg: 0.88 (10%)
+  SHAP dist_to_bishkek_km: 0.85 (9%)
+  SHAP is_urban_municipality: 0.79 (9%)
+  SHAP log_participants: 0.21 (2%)

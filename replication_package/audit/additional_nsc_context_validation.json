@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "employment_2020": {
+      "territory_sum_thousand": 2445.3,
+      "national_published_thousand": 2445.2,
+      "difference_thousand": 0.1,
+      "interpretation": "small 0.1-0.2 thousand difference; territorial values are displayed rounded to 0.1 thousand; retain and disclose, not treated as exact reconciliation"
+    },
+    "employment_2021": {
+      "territory_sum_thousand": 2537.9,
+      "national_published_thousand": 2537.9,
+      "difference_thousand": 0.0,
+      "interpretation": "small 0.1-0.2 thousand difference; territorial values are displayed rounded to 0.1 thousand; retain and disclose, not treated as exact reconciliation"
+    },
+    "employment_2022": {
+      "territory_sum_thousand": 2581.2,
+      "national_published_thousand": 2581.1,
+      "difference_thousand": 0.1,
+      "interpretation": "small 0.1-0.2 thousand difference; territorial values are displayed rounded to 0.1 thousand; retain and disclose, not treated as exact reconciliation"
+    },
+    "employment_2023": {
+      "territory_sum_thousand": 2656.2,
+      "national_published_thousand": 2656.2,
+      "difference_thousand": 0.0,
+      "interpretation": "small 0.1-0.2 thousand difference; territorial values are displayed rounded to 0.1 thousand; retain and disclose, not treated as exact reconciliation"
+    },
+    "employment_2024": {
+      "territory_sum_thousand": 2756.2,
+      "national_published_thousand": 2756.0,
+      "difference_thousand": 0.2,
+      "interpretation": "small 0.1-0.2 thousand difference; territorial values are displayed rounded to 0.1 thousand; retain and disclose, not treated as exact reconciliation"
+    },
+    "natural_increase_2021": {
+      "territory_sum": 111289,
+      "national_published": 111289,
+      "matches": true
+    },
+    "natural_increase_2022": {
+      "territory_sum": 118824,
+      "national_published": 118824,
+      "matches": true
+    },
+    "natural_increase_2023": {
+      "territory_sum": 114477,
+      "national_published": 114477,
+      "matches": true
+    },
+    "natural_increase_2024": {
+      "territory_sum": 108709,
+      "national_published": 108709,
+      "matches": true
+    },
+    "natural_increase_2025": {
+      "territory_sum": 107076,
+      "national_published": 107076,
+      "matches": true
+    }
+  },
+  "population_join": {
+    "rows": 9,
+    "all_9_territories_matched": true,
+    "population_sum_2025_thousand": 7281.8
+  },
+  "caveats": [
+    "Population is all-age, not applicant-age; per-capita metrics are exploratory only.",
+    "Newly commissioned school capacity is new student places, not stock of schools or total capacity.",
+    "An em dash in the source is coded as missing, not zero.",
+    "NSC Open Data source pages specify CC BY-NC-SA 4.0; verify compatibility with intended publication and repository redistribution."
+  ]
+}

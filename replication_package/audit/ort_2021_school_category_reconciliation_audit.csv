@@ -1,0 +1,6 @@
+year,school_location_category,participants_n_reported,grant_admissions_n_reported,participant_total_reported_n,grant_total_reported_n,unallocated_participants_after_sum_n,unallocated_grants_after_sum_n,reconciliation_status,source_note
+2021,Rural schools,19443,1906,45020,4125,2219,164,FAIL - published categories do not sum to national totals,CEATM/ЦООМО 2021 report category table; exclude from 2022-2025 category trend
+2021,High-altitude schools,6135,767,45020,4125,2219,164,FAIL - published categories do not sum to national totals,CEATM/ЦООМО 2021 report category table; exclude from 2022-2025 category trend
+2021,Bishkek schools,9339,640,45020,4125,2219,164,FAIL - published categories do not sum to national totals,CEATM/ЦООМО 2021 report category table; exclude from 2022-2025 category trend
+2021,Regional centres and small towns,7757,643,45020,4125,2219,164,FAIL - published categories do not sum to national totals,CEATM/ЦООМО 2021 report category table; exclude from 2022-2025 category trend
+2021,Other,127,5,45020,4125,2219,164,FAIL - published categories do not sum to national totals,CEATM/ЦООМО 2021 report category table; exclude from 2022-2025 category trend

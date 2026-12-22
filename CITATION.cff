@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the replication package as below."
+title: "Regional Representation and Grant Concentration in Kyrgyzstan's National Scholarship Test, 2002–2025: An Audited Descriptive Analysis [Replication package]"
+type: dataset
+authors:
+  - family-names: Kulzhanov
+    given-names: Argen
+    orcid: "https://orcid.org/0009-0002-8197-5450"
+    affiliation: "Ala-Too International University"
+  - family-names: Turdukulov
+    given-names: Aidin
+    orcid: "https://orcid.org/0009-0009-1313-9419"
+    affiliation: "Ala-Too International University"
+  - family-names: Mekuria
+    given-names: Remudin Reshid
+    orcid: "https://orcid.org/0000-0001-6207-8143"
+    affiliation: "Ala-Too International University"
+  - family-names: Sarosh
+    given-names: Ahmad
+    orcid: "https://orcid.org/0000-0002-2096-4267"
+    affiliation: "Ala-Too International University"
+doi: 10.5281/zenodo.25413807
+repository-code: "https://github.com/Aidin2005/ORT_analysis"
+date-released: 2026-12-19
+keywords:
+  - Kyrgyzstan
+  - National Scholarship Test
+  - ORT
+  - grant concentration
+  - data audit

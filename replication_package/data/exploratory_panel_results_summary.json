@@ -1,0 +1,967 @@
+{
+  "scope_note": "Restricted district panel: Bishkek absent, Osh city 4 rows, Talas-oblast districts excluded; results are exploratory and describe this sample only.",
+  "panel": {
+    "n_obs": 759,
+    "n_districts": 43,
+    "n_regions": 8,
+    "n_region_year_cells": 137,
+    "n_exact_one_year_lags": 673,
+    "coverage_pct_min": 56.4,
+    "coverage_pct_min_year": 2025,
+    "coverage_pct_max": 68.8,
+    "coverage_pct_max_year": 2007,
+    "coverage_pct_2025": 56.4,
+    "panel_minus_national_mean_range": [
+      -6.7,
+      -4.1
+    ],
+    "regions_present": [
+      "kg_batken",
+      "kg_chuy",
+      "kg_issyk_kul",
+      "kg_jalalabad",
+      "kg_naryn",
+      "kg_osh",
+      "kg_osh_city",
+      "kg_talas"
+    ],
+    "osh_city_rows": 4,
+    "urban_units": [
+      "г. Джалал-Абад",
+      "г. Кара-Куль",
+      "г. Каракол",
+      "г. Кызыл-Кия",
+      "г. Майлуу-Суу",
+      "г. Нарын",
+      "г. Ош",
+      "г. Таш-Кумыр",
+      "г. Токмок"
+    ],
+    "emis_imputed_districts": [
+      "Ысык-Атинский район",
+      "г. Майлуу-Суу"
+    ],
+    "corr_spec_priv_share": 0.85,
+    "participation_ratio_above_100_cells": 9,
+    "unique_values_region_level_features": {
+      "students_per_school_reg": 132,
+      "students_per_female_teacher_reg": 128,
+      "ort_participation_ratio_reg_pct": 135
+    }
+  },
+  "panel_regressions": {
+    "pooled_ols": {
+      "n_obs": 759,
+      "r2": 0.4239,
+      "coefficients": {
+        "is_urban_municipality": {
+          "beta": 2.5253,
+          "se_district_cluster": 1.8043,
+          "p_district_cluster": 0.1616,
+          "se_region_year_cluster": 1.2781,
+          "p_region_year_cluster": 0.0482,
+          "se_region_cluster_cr1": 1.7601,
+          "p_wild_cluster_bootstrap_region": 0.0179
+        },
+        "emis_selective_private_share_pct": {
+          "beta": 0.1494,
+          "se_district_cluster": 0.0511,
+          "p_district_cluster": 0.0035,
+          "se_region_year_cluster": 0.0264,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 0.0574,
+          "p_wild_cluster_bootstrap_region": 0.2801
+        },
+        "students_per_school_reg": {
+          "beta": 0.0307,
+          "se_district_cluster": 0.0136,
+          "p_district_cluster": 0.0243,
+          "se_region_year_cluster": 0.0113,
+          "p_region_year_cluster": 0.0064,
+          "se_region_cluster_cr1": 0.0226,
+          "p_wild_cluster_bootstrap_region": 0.2545
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.2089,
+          "se_district_cluster": 0.325,
+          "p_district_cluster": 0.5204,
+          "se_region_year_cluster": 0.2684,
+          "p_region_year_cluster": 0.4365,
+          "se_region_cluster_cr1": 0.3026,
+          "p_wild_cluster_bootstrap_region": 0.4941
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.0902,
+          "se_district_cluster": 0.0239,
+          "p_district_cluster": 0.0002,
+          "se_region_year_cluster": 0.0232,
+          "p_region_year_cluster": 0.0001,
+          "se_region_cluster_cr1": 0.0322,
+          "p_wild_cluster_bootstrap_region": 0.0249
+        },
+        "log_participants": {
+          "beta": -1.4322,
+          "se_district_cluster": 0.9182,
+          "p_district_cluster": 0.1188,
+          "se_region_year_cluster": 0.7451,
+          "p_region_year_cluster": 0.0546,
+          "se_region_cluster_cr1": 1.1272,
+          "p_wild_cluster_bootstrap_region": 0.3947
+        }
+      }
+    },
+    "region_year_fe": {
+      "n_obs": 759,
+      "r2": 0.7669,
+      "coefficients": {
+        "is_urban_municipality": {
+          "beta": 2.792,
+          "se_district_cluster": 1.8057,
+          "p_district_cluster": 0.1221,
+          "se_region_year_cluster": 0.899,
+          "p_region_year_cluster": 0.0019,
+          "se_region_cluster_cr1": 1.733,
+          "p_wild_cluster_bootstrap_region": 0.019
+        },
+        "emis_selective_private_share_pct": {
+          "beta": 0.166,
+          "se_district_cluster": 0.0409,
+          "p_district_cluster": 0.0,
+          "se_region_year_cluster": 0.0185,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 0.0473,
+          "p_wild_cluster_bootstrap_region": 0.2997
+        },
+        "students_per_school_reg": {
+          "beta": -0.0665,
+          "se_district_cluster": 0.0104,
+          "p_district_cluster": 0.0,
+          "se_region_year_cluster": 0.0071,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 0.0183,
+          "p_wild_cluster_bootstrap_region": 0.2676
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.2154,
+          "se_district_cluster": 0.4624,
+          "p_district_cluster": 0.6413,
+          "se_region_year_cluster": 0.2775,
+          "p_region_year_cluster": 0.4376,
+          "se_region_cluster_cr1": 0.612,
+          "p_wild_cluster_bootstrap_region": 0.9075
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.0779,
+          "se_district_cluster": 0.0358,
+          "p_district_cluster": 0.0295,
+          "se_region_year_cluster": 0.0425,
+          "p_region_year_cluster": 0.0671,
+          "se_region_cluster_cr1": 0.0454,
+          "p_wild_cluster_bootstrap_region": 0.2109
+        },
+        "log_participants": {
+          "beta": -0.9793,
+          "se_district_cluster": 1.0627,
+          "p_district_cluster": 0.3568,
+          "se_region_year_cluster": 0.4917,
+          "p_region_year_cluster": 0.0464,
+          "se_region_cluster_cr1": 1.6006,
+          "p_wild_cluster_bootstrap_region": 0.8793
+        }
+      }
+    },
+    "twfe_district_year": {
+      "n_obs": 759,
+      "r2": 0.8681,
+      "coefficients": {
+        "students_per_school_reg": {
+          "beta": -0.0594,
+          "se_district_cluster": 0.0096,
+          "p_district_cluster": 0.0,
+          "se_region_year_cluster": 0.0072,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 0.0157,
+          "p_wild_cluster_bootstrap_region": 0.1629
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.1572,
+          "se_district_cluster": 0.467,
+          "p_district_cluster": 0.7364,
+          "se_region_year_cluster": 0.2836,
+          "p_region_year_cluster": 0.5794,
+          "se_region_cluster_cr1": 0.586,
+          "p_wild_cluster_bootstrap_region": 0.8974
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.1001,
+          "se_district_cluster": 0.0463,
+          "p_district_cluster": 0.0305,
+          "se_region_year_cluster": 0.0487,
+          "p_region_year_cluster": 0.04,
+          "se_region_cluster_cr1": 0.0529,
+          "p_wild_cluster_bootstrap_region": 0.1683
+        },
+        "log_participants": {
+          "beta": -4.5409,
+          "se_district_cluster": 1.64,
+          "p_district_cluster": 0.0056,
+          "se_region_year_cluster": 0.8922,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 1.4086,
+          "p_wild_cluster_bootstrap_region": 0.1217
+        }
+      }
+    },
+    "twfe_region_trends": {
+      "n_obs": 759,
+      "r2": 0.8994,
+      "coefficients": {
+        "students_per_school_reg": {
+          "beta": -0.0204,
+          "se_district_cluster": 0.0125,
+          "p_district_cluster": 0.1013,
+          "se_region_year_cluster": 0.0143,
+          "p_region_year_cluster": 0.1524,
+          "se_region_cluster_cr1": 0.0106,
+          "p_wild_cluster_bootstrap_region": 0.0974
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.7482,
+          "se_district_cluster": 0.3186,
+          "p_district_cluster": 0.0189,
+          "se_region_year_cluster": 0.3457,
+          "p_region_year_cluster": 0.0305,
+          "se_region_cluster_cr1": 0.4585,
+          "p_wild_cluster_bootstrap_region": 0.0859
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.1051,
+          "se_district_cluster": 0.0524,
+          "p_district_cluster": 0.0452,
+          "se_region_year_cluster": 0.0402,
+          "p_region_year_cluster": 0.009,
+          "se_region_cluster_cr1": 0.0615,
+          "p_wild_cluster_bootstrap_region": 0.3212
+        },
+        "log_participants": {
+          "beta": -4.1395,
+          "se_district_cluster": 1.3034,
+          "p_district_cluster": 0.0015,
+          "se_region_year_cluster": 0.6629,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 1.2421,
+          "p_wild_cluster_bootstrap_region": 0.119
+        }
+      }
+    },
+    "twfe_region_x_year": {
+      "n_obs": 759,
+      "r2": 0.9236,
+      "coefficients": {
+        "log_participants": {
+          "beta": -4.4428,
+          "se_district_cluster": 1.3347,
+          "p_district_cluster": 0.0009,
+          "se_region_year_cluster": 0.5881,
+          "p_region_year_cluster": 0.0,
+          "se_region_cluster_cr1": 1.2258,
+          "p_wild_cluster_bootstrap_region": 0.1348
+        }
+      }
+    },
+    "twfe_region_trends_excl_chuy_2024_2025": {
+      "n_obs": 743,
+      "coefficients": {
+        "students_per_school_reg": {
+          "beta": -0.0164,
+          "p_wild_cluster_bootstrap_region": 0.1648
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.7904,
+          "p_wild_cluster_bootstrap_region": 0.1249
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.1048,
+          "p_wild_cluster_bootstrap_region": 0.3699
+        },
+        "log_participants": {
+          "beta": -4.0226,
+          "p_wild_cluster_bootstrap_region": 0.1408
+        }
+      }
+    },
+    "r2_district_year_fe_only": 0.817,
+    "r2_added_by_covariates": 0.0511,
+    "n_region_clusters": 8,
+    "n_region_year_clusters": 137
+  },
+  "spatial_lag_models": {
+    "region_year_fe": {
+      "fixed_effects": "region_id + year",
+      "k": 5,
+      "w_mode": "knn_inv_dist",
+      "rho": 0.0762,
+      "rho_se": 0.0452,
+      "rho_p_wald": 0.0921,
+      "lr_stat_rho0": 2.74,
+      "lr_p_rho0": 0.098,
+      "logLik": -2147.95,
+      "pseudo_r2": 0.768,
+      "n_parameters": 34,
+      "coefficients": {
+        "is_urban_municipality": {
+          "beta": 2.8327,
+          "se": 0.7581
+        },
+        "emis_selective_private_share_pct": {
+          "beta": 0.1686,
+          "se": 0.0152
+        },
+        "students_per_school_reg": {
+          "beta": -0.0636,
+          "se": 0.006
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.2428,
+          "se": 0.2548
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.0749,
+          "se": 0.03
+        },
+        "log_participants": {
+          "beta": -1.0034,
+          "se": 0.3982
+        }
+      }
+    },
+    "district_year_fe": {
+      "fixed_effects": "district_id + year",
+      "k": 5,
+      "w_mode": "knn_inv_dist",
+      "rho": 0.2962,
+      "rho_se": 0.0397,
+      "rho_p_wald": 0.0,
+      "lr_stat_rho0": 47.02,
+      "lr_p_rho0": 0.0,
+      "logLik": -1909.66,
+      "pseudo_r2": 0.8784,
+      "n_parameters": 67,
+      "coefficients": {
+        "students_per_school_reg": {
+          "beta": -0.049,
+          "se": 0.0047
+        },
+        "students_per_female_teacher_reg": {
+          "beta": 0.3126,
+          "se": 0.1883
+        },
+        "ort_participation_ratio_reg_pct": {
+          "beta": 0.0843,
+          "se": 0.0221
+        },
+        "log_participants": {
+          "beta": -3.8218,
+          "se": 0.6339
+        }
+      },
+      "bootstrap_reps": 199,
+      "rho_bootstrap_bias": -0.0534,
+      "rho_bias_corrected": 0.3496,
+      "rho_bootstrap_sd": 0.0456
+    },
+    "district_region_x_year_fe": {
+      "fixed_effects": "district_id + region_year",
+      "k": 5,
+      "w_mode": "knn_inv_dist",
+      "rho": -0.1248,
+      "rho_se": 0.0472,
+      "rho_p_wald": 0.0083,
+      "lr_stat_rho0": 6.46,
+      "lr_p_rho0": 0.011,
+      "logLik": -1723.04,
+      "pseudo_r2": 0.9244,
+      "n_parameters": 182,
+      "coefficients": {
+        "log_participants": {
+          "beta": -4.5895,
+          "se": 0.55
+        }
+      },
+      "bootstrap_reps": 199,
+      "rho_bootstrap_bias": -0.2158,
+      "rho_bias_corrected": 0.091,
+      "rho_bootstrap_sd": 0.0604
+    },
+    "w_sensitivity": {
+      "k=3": {
+        "district_year_rho": 0.267,
+        "district_year_lr_p": 0.0,
+        "region_x_year_rho": -0.0504,
+        "region_x_year_lr_p": 0.1849
+      },
+      "k=7": {
+        "district_year_rho": 0.3111,
+        "district_year_lr_p": 0.0,
+        "region_x_year_rho": -0.2337,
+        "region_x_year_lr_p": 0.0001
+      },
+      "k=5 binary": {
+        "district_year_rho": 0.3067,
+        "district_year_lr_p": 0.0,
+        "region_x_year_rho": -0.1509,
+        "region_x_year_lr_p": 0.0068
+      },
+      "inverse distance, all units": {
+        "district_year_rho": 0.442,
+        "district_year_lr_p": 0.0,
+        "region_x_year_rho": -0.95,
+        "region_x_year_lr_p": 0.0
+      }
+    },
+    "share_of_5nn_in_same_region": 0.648
+  },
+  "prediction": {
+    "n_obs": 673,
+    "eval_years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "rolling_mean_score": {
+      "n_forecasts": 326,
+      "metrics": {
+        "OLS": {
+          "mae": 3.609,
+          "rmse": 4.467,
+          "r2": 0.403,
+          "r2_within_year": 0.63
+        },
+        "Ridge": {
+          "mae": 3.606,
+          "rmse": 4.454,
+          "r2": 0.407,
+          "r2_within_year": 0.629
+        },
+        "Lasso": {
+          "mae": 3.614,
+          "rmse": 4.507,
+          "r2": 0.392,
+          "r2_within_year": 0.639
+        },
+        "Random Forest": {
+          "mae": 3.557,
+          "rmse": 4.492,
+          "r2": 0.397,
+          "r2_within_year": 0.629
+        },
+        "CatBoost": {
+          "mae": 3.439,
+          "rmse": 4.37,
+          "r2": 0.429,
+          "r2_within_year": 0.631
+        },
+        "Persistence": {
+          "mae": 3.415,
+          "rmse": 4.396,
+          "r2": 0.422,
+          "r2_within_year": 0.617
+        },
+        "Persistence + drift": {
+          "mae": 3.488,
+          "rmse": 4.439,
+          "r2": 0.411,
+          "r2_within_year": 0.617
+        },
+        "AR(1)": {
+          "mae": 3.531,
+          "rmse": 4.496,
+          "r2": 0.395,
+          "r2_within_year": 0.644
+        }
+      },
+      "loss_differential_tests": {
+        "OLS vs Persistence": {
+          "mae_diff": 0.194,
+          "ci95": [
+            0.118,
+            0.267
+          ],
+          "dm_t_cluster": 5.1,
+          "dm_p_cluster": 0.0
+        },
+        "Ridge vs Persistence": {
+          "mae_diff": 0.191,
+          "ci95": [
+            0.1,
+            0.283
+          ],
+          "dm_t_cluster": 4.09,
+          "dm_p_cluster": 0.0
+        },
+        "Lasso vs Persistence": {
+          "mae_diff": 0.199,
+          "ci95": [
+            0.123,
+            0.275
+          ],
+          "dm_t_cluster": 5.02,
+          "dm_p_cluster": 0.0
+        },
+        "Random Forest vs Persistence": {
+          "mae_diff": 0.142,
+          "ci95": [
+            0.016,
+            0.269
+          ],
+          "dm_t_cluster": 2.17,
+          "dm_p_cluster": 0.0304
+        },
+        "CatBoost vs Persistence": {
+          "mae_diff": 0.024,
+          "ci95": [
+            -0.109,
+            0.152
+          ],
+          "dm_t_cluster": 0.35,
+          "dm_p_cluster": 0.7253
+        },
+        "Persistence + drift vs Persistence": {
+          "mae_diff": 0.073,
+          "ci95": [
+            0.054,
+            0.091
+          ],
+          "dm_t_cluster": 7.5,
+          "dm_p_cluster": 0.0
+        },
+        "AR(1) vs Persistence": {
+          "mae_diff": 0.116,
+          "ci95": [
+            0.062,
+            0.171
+          ],
+          "dm_t_cluster": 4.13,
+          "dm_p_cluster": 0.0
+        },
+        "CatBoost vs Ridge": {
+          "mae_diff": -0.167,
+          "ci95": [
+            -0.294,
+            -0.049
+          ],
+          "dm_t_cluster": -2.6,
+          "dm_p_cluster": 0.0094
+        },
+        "CatBoost vs AR(1)": {
+          "mae_diff": -0.092,
+          "ci95": [
+            -0.203,
+            0.021
+          ],
+          "dm_t_cluster": -1.57,
+          "dm_p_cluster": 0.1164
+        }
+      },
+      "mae_by_year": {
+        "OLS": {
+          "2018": 2.749,
+          "2019": 3.565,
+          "2020": 5.477,
+          "2021": 2.022,
+          "2022": 1.988,
+          "2023": 2.863,
+          "2024": 7.198,
+          "2025": 2.987
+        },
+        "Ridge": {
+          "2018": 2.852,
+          "2019": 3.713,
+          "2020": 5.216,
+          "2021": 2.076,
+          "2022": 2.024,
+          "2023": 2.875,
+          "2024": 7.259,
+          "2025": 2.819
+        },
+        "Lasso": {
+          "2018": 2.888,
+          "2019": 3.901,
+          "2020": 4.878,
+          "2021": 2.067,
+          "2022": 1.977,
+          "2023": 3.001,
+          "2024": 7.688,
+          "2025": 2.503
+        },
+        "Random Forest": {
+          "2018": 2.934,
+          "2019": 3.541,
+          "2020": 4.651,
+          "2021": 2.193,
+          "2022": 1.931,
+          "2023": 2.727,
+          "2024": 7.805,
+          "2025": 2.654
+        },
+        "CatBoost": {
+          "2018": 2.581,
+          "2019": 3.494,
+          "2020": 4.359,
+          "2021": 1.91,
+          "2022": 1.949,
+          "2023": 2.96,
+          "2024": 7.706,
+          "2025": 2.533
+        },
+        "Persistence": {
+          "2018": 2.812,
+          "2019": 3.872,
+          "2020": 3.778,
+          "2021": 1.959,
+          "2022": 2.071,
+          "2023": 2.971,
+          "2024": 7.751,
+          "2025": 2.102
+        },
+        "Persistence + drift": {
+          "2018": 2.888,
+          "2019": 3.837,
+          "2020": 4.167,
+          "2021": 1.957,
+          "2022": 2.075,
+          "2023": 2.967,
+          "2024": 7.657,
+          "2025": 2.35
+        },
+        "AR(1)": {
+          "2018": 3.004,
+          "2019": 4.257,
+          "2020": 3.85,
+          "2021": 2.07,
+          "2022": 1.98,
+          "2023": 3.054,
+          "2024": 7.996,
+          "2025": 2.039
+        }
+      }
+    },
+    "rolling_score_dev_national": {
+      "n_forecasts": 326,
+      "metrics": {
+        "OLS": {
+          "mae": 2.091,
+          "rmse": 2.769,
+          "r2": 0.651,
+          "r2_within_year": 0.664
+        },
+        "Ridge": {
+          "mae": 2.088,
+          "rmse": 2.759,
+          "r2": 0.653,
+          "r2_within_year": 0.666
+        },
+        "Lasso": {
+          "mae": 2.055,
+          "rmse": 2.752,
+          "r2": 0.655,
+          "r2_within_year": 0.664
+        },
+        "Random Forest": {
+          "mae": 2.133,
+          "rmse": 2.814,
+          "r2": 0.64,
+          "r2_within_year": 0.649
+        },
+        "CatBoost": {
+          "mae": 2.106,
+          "rmse": 2.771,
+          "r2": 0.65,
+          "r2_within_year": 0.658
+        },
+        "Persistence": {
+          "mae": 2.201,
+          "rmse": 2.933,
+          "r2": 0.609,
+          "r2_within_year": 0.617
+        },
+        "Persistence + drift": {
+          "mae": 2.202,
+          "rmse": 2.936,
+          "r2": 0.608,
+          "r2_within_year": 0.617
+        },
+        "AR(1)": {
+          "mae": 2.067,
+          "rmse": 2.772,
+          "r2": 0.65,
+          "r2_within_year": 0.659
+        }
+      },
+      "loss_differential_tests": {
+        "OLS vs Persistence": {
+          "mae_diff": -0.11,
+          "ci95": [
+            -0.174,
+            -0.047
+          ],
+          "dm_t_cluster": -3.35,
+          "dm_p_cluster": 0.0008
+        },
+        "Ridge vs Persistence": {
+          "mae_diff": -0.113,
+          "ci95": [
+            -0.193,
+            -0.034
+          ],
+          "dm_t_cluster": -2.82,
+          "dm_p_cluster": 0.0048
+        },
+        "Lasso vs Persistence": {
+          "mae_diff": -0.146,
+          "ci95": [
+            -0.205,
+            -0.089
+          ],
+          "dm_t_cluster": -4.95,
+          "dm_p_cluster": 0.0
+        },
+        "Random Forest vs Persistence": {
+          "mae_diff": -0.068,
+          "ci95": [
+            -0.206,
+            0.069
+          ],
+          "dm_t_cluster": -0.99,
+          "dm_p_cluster": 0.3238
+        },
+        "CatBoost vs Persistence": {
+          "mae_diff": -0.095,
+          "ci95": [
+            -0.196,
+            0.003
+          ],
+          "dm_t_cluster": -1.85,
+          "dm_p_cluster": 0.0638
+        },
+        "Persistence + drift vs Persistence": {
+          "mae_diff": 0.001,
+          "ci95": [
+            -0.006,
+            0.007
+          ],
+          "dm_t_cluster": 0.16,
+          "dm_p_cluster": 0.8739
+        },
+        "AR(1) vs Persistence": {
+          "mae_diff": -0.134,
+          "ci95": [
+            -0.179,
+            -0.09
+          ],
+          "dm_t_cluster": -5.83,
+          "dm_p_cluster": 0.0
+        },
+        "CatBoost vs Ridge": {
+          "mae_diff": 0.018,
+          "ci95": [
+            -0.045,
+            0.079
+          ],
+          "dm_t_cluster": 0.57,
+          "dm_p_cluster": 0.5713
+        },
+        "CatBoost vs AR(1)": {
+          "mae_diff": 0.039,
+          "ci95": [
+            -0.036,
+            0.114
+          ],
+          "dm_t_cluster": 1.0,
+          "dm_p_cluster": 0.3197
+        }
+      },
+      "mae_by_year": {
+        "OLS": {
+          "2018": 2.034,
+          "2019": 1.975,
+          "2020": 1.311,
+          "2021": 1.977,
+          "2022": 2.004,
+          "2023": 2.667,
+          "2024": 2.786,
+          "2025": 1.97
+        },
+        "Ridge": {
+          "2018": 2.131,
+          "2019": 1.962,
+          "2020": 1.272,
+          "2021": 1.988,
+          "2022": 2.004,
+          "2023": 2.649,
+          "2024": 2.729,
+          "2025": 1.965
+        },
+        "Lasso": {
+          "2018": 1.967,
+          "2019": 1.891,
+          "2020": 1.279,
+          "2021": 2.02,
+          "2022": 1.986,
+          "2023": 2.71,
+          "2024": 2.67,
+          "2025": 1.909
+        },
+        "Random Forest": {
+          "2018": 1.946,
+          "2019": 2.084,
+          "2020": 1.5,
+          "2021": 2.273,
+          "2022": 2.065,
+          "2023": 2.844,
+          "2024": 2.355,
+          "2025": 1.993
+        },
+        "CatBoost": {
+          "2018": 2.031,
+          "2019": 2.013,
+          "2020": 1.488,
+          "2021": 2.092,
+          "2022": 2.04,
+          "2023": 2.75,
+          "2024": 2.517,
+          "2025": 1.916
+        },
+        "Persistence": {
+          "2018": 2.207,
+          "2019": 1.983,
+          "2020": 1.517,
+          "2021": 1.941,
+          "2022": 2.032,
+          "2023": 2.861,
+          "2024": 3.083,
+          "2025": 1.98
+        },
+        "Persistence + drift": {
+          "2018": 2.217,
+          "2019": 1.985,
+          "2020": 1.502,
+          "2021": 1.945,
+          "2022": 2.03,
+          "2023": 2.84,
+          "2024": 3.103,
+          "2025": 1.988
+        },
+        "AR(1)": {
+          "2018": 1.952,
+          "2019": 1.879,
+          "2020": 1.295,
+          "2021": 2.024,
+          "2022": 2.019,
+          "2023": 2.766,
+          "2024": 2.699,
+          "2025": 1.896
+        }
+      }
+    },
+    "catboost_seed_mae_range_raw": [
+      3.402,
+      3.477
+    ],
+    "cross_sectional": {
+      "groupkfold_district": {
+        "CatBoost (7 features)": {
+          "mae": 4.26,
+          "rmse": 5.701,
+          "r2": 0.557,
+          "r2_within_year": 0.224
+        },
+        "CatBoost (4 district-level features)": {
+          "mae": 7.024,
+          "rmse": 8.956,
+          "r2": -0.094,
+          "r2_within_year": -0.118
+        },
+        "Region-year mean of other districts": {
+          "mae": 4.345,
+          "rmse": 5.771,
+          "r2": 0.546,
+          "r2_within_year": 0.095
+        },
+        "Region-year mean + urban flag (OLS)": {
+          "mae": 3.922,
+          "rmse": 4.919,
+          "r2": 0.67,
+          "r2_within_year": 0.352
+        },
+        "Year mean + urban flag (OLS)": {
+          "mae": 4.364,
+          "rmse": 5.738,
+          "r2": 0.551,
+          "r2_within_year": 0.106
+        }
+      },
+      "leave_one_region_out": {
+        "CatBoost (7 features)": {
+          "mae": 5.938,
+          "rmse": 7.741,
+          "r2": 0.183,
+          "r2_within_year": -0.362
+        },
+        "CatBoost (4 district-level features)": {
+          "mae": 6.989,
+          "rmse": 8.45,
+          "r2": 0.026,
+          "r2_within_year": 0.11
+        },
+        "Region-year mean of other districts": {
+          "mae": 4.96,
+          "rmse": 6.57,
+          "r2": 0.411,
+          "r2_within_year": -0.173
+        },
+        "Region-year mean + urban flag (OLS)": {
+          "mae": 4.945,
+          "rmse": 6.539,
+          "r2": 0.417,
+          "r2_within_year": -0.157
+        },
+        "Year mean + urban flag (OLS)": {
+          "mae": 4.853,
+          "rmse": 6.466,
+          "r2": 0.43,
+          "r2_within_year": -0.133
+        }
+      }
+    },
+    "oof_treeshap_mean_abs": {
+      "groupkfold_district": {
+        "students_per_school_reg": 3.391,
+        "ort_participation_ratio_reg_pct": 1.691,
+        "emis_selective_private_share_pct": 1.195,
+        "students_per_female_teacher_reg": 0.88,
+        "dist_to_bishkek_km": 0.849,
+        "is_urban_municipality": 0.794,
+        "log_participants": 0.215
+      },
+      "leave_one_region_out": {
+        "students_per_school_reg": 4.147,
+        "ort_participation_ratio_reg_pct": 1.967,
+        "emis_selective_private_share_pct": 1.242,
+        "students_per_female_teacher_reg": 1.161,
+        "is_urban_municipality": 1.013,
+        "dist_to_bishkek_km": 0.621,
+        "log_participants": 0.3
+      }
+    },
+    "oof_treeshap_share_region_level_features": {
+      "groupkfold_district": 0.661,
+      "leave_one_region_out": 0.696
+    }
+  }
+}

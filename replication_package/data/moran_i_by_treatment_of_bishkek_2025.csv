@@ -1,0 +1,13 @@
+variant,k,I,p,lo,hi
+56 units (Bishkek as 4 districts),4,0.2357,0.0092,-0.1696,0.1763
+56 units (Bishkek as 4 districts),5,0.1967,0.0137,-0.1535,0.1597
+56 units (Bishkek as 4 districts),6,0.167,0.0211,-0.1415,0.1495
+56 units (Bishkek as 4 districts),8,0.131,0.0375,-0.1229,0.1281
+53 units (Bishkek as one unit),4,-0.033,0.7309,-0.1823,0.1785
+53 units (Bishkek as one unit),5,-0.0076,0.9336,-0.1624,0.1616
+53 units (Bishkek as one unit),6,-0.0108,0.8966,-0.1493,0.1481
+53 units (Bishkek as one unit),8,-0.032,0.6632,-0.1322,0.1288
+52 units (Bishkek excluded),4,0.0678,0.5017,-0.1827,0.1824
+52 units (Bishkek excluded),5,0.0725,0.4254,-0.1635,0.165
+52 units (Bishkek excluded),6,0.0613,0.4675,-0.1498,0.1541
+52 units (Bishkek excluded),8,0.033,0.6617,-0.1325,0.1329

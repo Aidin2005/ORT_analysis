@@ -1,0 +1,190 @@
+{
+  "participants_2003": 35247,
+  "participants_2025": 57458,
+  "participants_change_2003_2025_pct": 63.0,
+  "grants_2003": 4626,
+  "grants_2025": 7103,
+  "grants_change_2003_2025_pct": 53.5,
+  "grants_change_2023_2024_pct": 61.3,
+  "participants_change_2023_2024_pct": 1.7,
+  "national_mean_score_2023": 121.8,
+  "national_mean_score_2024": 128.4,
+  "hhi_2003": 0.1244,
+  "hhi_2025": 0.1362,
+  "neff_2003": 8.04,
+  "neff_2025": 7.34,
+  "hhi_kendall_tau_2003_2025": 0.621,
+  "hhi_kendall_p_2003_2025": 1.03e-05,
+  "hhi_kendall_tau_2003_2023": 0.543,
+  "hhi_kendall_p_2003_2023": 0.000363,
+  "hhi_theil_sen_slope_per_year": 0.00036,
+  "hhi_change_2003_2025": 0.0118,
+  "hhi_decomposition": [
+    {
+      "territory": "Osh oblast",
+      "grant_share_2003_pct": 16.6667,
+      "grant_share_2025_pct": 21.2727,
+      "share_change_pp": 4.606,
+      "hhi_contribution_change": 0.0175,
+      "share_of_total_hhi_change_pct": 147.8333
+    },
+    {
+      "territory": "Bishkek city",
+      "grant_share_2003_pct": 14.2456,
+      "grant_share_2025_pct": 18.1191,
+      "share_change_pp": 3.8735,
+      "hhi_contribution_change": 0.0125,
+      "share_of_total_hhi_change_pct": 106.0556
+    },
+    {
+      "territory": "Batken oblast",
+      "grant_share_2003_pct": 8.7765,
+      "grant_share_2025_pct": 9.5734,
+      "share_change_pp": 0.7969,
+      "hhi_contribution_change": 0.0015,
+      "share_of_total_hhi_change_pct": 12.3713
+    },
+    {
+      "territory": "Osh city",
+      "grant_share_2003_pct": 4.6476,
+      "grant_share_2025_pct": 5.0401,
+      "share_change_pp": 0.3925,
+      "hhi_contribution_change": 0.0004,
+      "share_of_total_hhi_change_pct": 3.2166
+    },
+    {
+      "territory": "Issyk-Kul oblast",
+      "grant_share_2003_pct": 11.0895,
+      "grant_share_2025_pct": 10.8546,
+      "share_change_pp": -0.2349,
+      "hhi_contribution_change": -0.0005,
+      "share_of_total_hhi_change_pct": -4.3612
+    },
+    {
+      "territory": "Talas oblast",
+      "grant_share_2003_pct": 6.0527,
+      "grant_share_2025_pct": 4.9275,
+      "share_change_pp": -1.1252,
+      "hhi_contribution_change": -0.0012,
+      "share_of_total_hhi_change_pct": -10.4524
+    },
+    {
+      "territory": "Naryn oblast",
+      "grant_share_2003_pct": 10.2681,
+      "grant_share_2025_pct": 9.1933,
+      "share_change_pp": -1.0748,
+      "hhi_contribution_change": -0.0021,
+      "share_of_total_hhi_change_pct": -17.6944
+    },
+    {
+      "territory": "Jalal-Abad oblast",
+      "grant_share_2003_pct": 14.3537,
+      "grant_share_2025_pct": 13.3746,
+      "share_change_pp": -0.979,
+      "hhi_contribution_change": -0.0027,
+      "share_of_total_hhi_change_pct": -22.9652
+    },
+    {
+      "territory": "Chuy oblast",
+      "grant_share_2003_pct": 13.8997,
+      "grant_share_2025_pct": 7.6447,
+      "share_change_pp": -6.255,
+      "hhi_contribution_change": -0.0135,
+      "share_of_total_hhi_change_pct": -114.0036
+    }
+  ],
+  "participant_hhi_2025": 0.1543,
+  "grant_hhi_2025": 0.1362,
+  "participant_neff_2025": 6.48,
+  "rural_share_2021_reported": 67.5,
+  "rural_share_2022_reported": 48.8,
+  "rural_plus_high_altitude_2022_pct": 67.1,
+  "rural_plus_high_altitude_2025_pct": 65.8,
+  "moran_I_k5": 0.1967,
+  "moran_z_k5": 2.68,
+  "moran_p_k5": 0.0137,
+  "moran_I_sensitivity": {
+    "k=4": {
+      "moran_I": 0.2357,
+      "z": 2.85,
+      "p": 0.0089
+    },
+    "k=6": {
+      "moran_I": 0.167,
+      "z": 2.48,
+      "p": 0.0238
+    },
+    "k=8": {
+      "moran_I": 0.131,
+      "z": 2.32,
+      "p": 0.0416
+    }
+  },
+  "n_local_p_lt_005": 8,
+  "n_local_fdr_q_lt_005": 7,
+  "fdr_significant_units": [
+    {
+      "locality_reporting_unit": "Ленинский район",
+      "territory": "Bishkek city",
+      "mean_ort_score": 131.1,
+      "lisa_quadrant_exploratory": "High-High",
+      "local_fdr_qvalue": 0.0146
+    },
+    {
+      "locality_reporting_unit": "Октябрьский район",
+      "territory": "Bishkek city",
+      "mean_ort_score": 142.2,
+      "lisa_quadrant_exploratory": "High-High",
+      "local_fdr_qvalue": 0.0232
+    },
+    {
+      "locality_reporting_unit": "Первомайский район",
+      "territory": "Bishkek city",
+      "mean_ort_score": 137.4,
+      "lisa_quadrant_exploratory": "High-High",
+      "local_fdr_qvalue": 0.0146
+    },
+    {
+      "locality_reporting_unit": "Свердловский район",
+      "territory": "Bishkek city",
+      "mean_ort_score": 137.2,
+      "lisa_quadrant_exploratory": "High-High",
+      "local_fdr_qvalue": 0.0146
+    },
+    {
+      "locality_reporting_unit": "Аламединский район",
+      "territory": "Chuy oblast",
+      "mean_ort_score": 120.1,
+      "lisa_quadrant_exploratory": "Low-High",
+      "local_fdr_qvalue": 0.0112
+    },
+    {
+      "locality_reporting_unit": "Иссык-Атинский район и г. Кант",
+      "territory": "Chuy oblast",
+      "mean_ort_score": 124.1,
+      "lisa_quadrant_exploratory": "Low-High",
+      "local_fdr_qvalue": 0.0146
+    },
+    {
+      "locality_reporting_unit": "Сокулукский район",
+      "territory": "Chuy oblast",
+      "mean_ort_score": 119.8,
+      "lisa_quadrant_exploratory": "Low-High",
+      "local_fdr_qvalue": 0.0149
+    }
+  ],
+  "quadrant_counts": {
+    "Low-Low": 20,
+    "Low-High": 14,
+    "High-Low": 13,
+    "High-High": 9
+  },
+  "grants_per_100_median": 13.7,
+  "grants_per_100_min": 5.8,
+  "grants_per_100_max": 31.2,
+  "chuy_units_in_bottom5": 4,
+  "score_range": [
+    116.5,
+    142.2
+  ]
+}

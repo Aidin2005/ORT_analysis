@@ -1,0 +1,21 @@
+year,school_location_category,ort_participants_n,grant_admissions_n,participant_share_pct,grant_share_pct,representation_index,national_participants_n,national_grant_admissions_n,category_counts_reconcile_to_national,source_url,source_note
+2022,Rural schools,23689,2142,46.28294550925112,48.560417138970756,1.0492075775355398,51183,4411,True,https://testing.kg/,CEATM report detailed school-location category table
+2022,High-altitude schools,6783,819,13.252447101576696,18.56721831784176,1.401040741798754,51183,4411,True,https://testing.kg/,CEATM report detailed school-location category table
+2022,Bishkek schools,11309,720,22.095226930816874,16.322829290410336,0.7387491127164845,51183,4411,True,https://testing.kg/,CEATM report detailed school-location category table
+2022,Regional centres and small towns,9173,722,17.921966277865696,16.3681704828837,0.9133021583183653,51183,4411,True,https://testing.kg/,CEATM report detailed school-location category table
+2022,Other,229,8,0.4474141804896157,0.18136476989344819,0.4053621405002777,51183,4411,True,https://testing.kg/,CEATM report detailed school-location category table
+2023,Rural schools,23299,2157,45.61901591839132,49.55203308063405,1.0862144235920952,51073,4353,True,https://testing.kg/,CEATM report detailed school-location category table
+2023,High-altitude schools,6603,764,12.92855324731267,17.55111417413278,1.3575466518483772,51073,4353,True,https://testing.kg/,CEATM report detailed school-location category table
+2023,Bishkek schools,11462,686,22.442386388111135,15.759246496668965,0.7022090353554127,51073,4353,True,https://testing.kg/,CEATM report detailed school-location category table
+2023,Regional centres and small towns,9375,728,18.356078554226304,16.724098322995633,0.9110931985603797,51073,4353,True,https://testing.kg/,CEATM report detailed school-location category table
+2023,Other,334,18,0.6539658919585691,0.4135079255685734,0.6323080922923278,51073,4353,True,https://testing.kg/,CEATM report detailed school-location category table
+2024,Rural schools,23335,3484,44.921649405151506,49.62256088876229,1.1046469029044979,51946,7021,True,https://testing.kg/,CEATM report detailed school-location category table
+2024,High-altitude schools,6431,1265,12.38016401647865,18.017376442102265,1.4553423054912833,51946,7021,True,https://testing.kg/,CEATM report detailed school-location category table
+2024,Bishkek schools,12128,1117,23.34732221922766,15.909414613302948,0.6814235253154972,51946,7021,True,https://testing.kg/,CEATM report detailed school-location category table
+2024,Regional centres and small towns,9745,1136,18.75986601470758,16.180031334567726,0.8624811777377682,51946,7021,True,https://testing.kg/,CEATM report detailed school-location category table
+2024,Other,307,19,0.5909983444346052,0.2706167212647771,0.4578975961830655,51946,7021,True,https://testing.kg/,CEATM report detailed school-location category table
+2025,Rural schools,24211,3421,42.1368651884855,48.16274813459102,1.1430073860300403,57458,7103,True,https://testing.kg/media/Report_ORT_2025_ru.pdf,CEATM report detailed school-location category table
+2025,High-altitude schools,6769,1253,11.780779003794075,17.640433619597353,1.497391099002548,57458,7103,True,https://testing.kg/media/Report_ORT_2025_ru.pdf,CEATM report detailed school-location category table
+2025,Bishkek schools,14503,1163,25.241045633332174,16.373363367591157,0.6486800747259552,57458,7103,True,https://testing.kg/media/Report_ORT_2025_ru.pdf,CEATM report detailed school-location category table
+2025,Regional centres and small towns,11521,1235,20.05116780953044,17.387019569196113,0.8671325148918239,57458,7103,True,https://testing.kg/media/Report_ORT_2025_ru.pdf,CEATM report detailed school-location category table
+2025,Other,454,31,0.7901423648578092,0.4364353090243559,0.5523502199542167,57458,7103,True,https://testing.kg/media/Report_ORT_2025_ru.pdf,CEATM report detailed school-location category table
